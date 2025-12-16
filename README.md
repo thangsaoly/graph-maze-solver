@@ -14,20 +14,24 @@ This program is designed to solve mazes represented as 2D grids using graph trav
 
 ## How to Use
 1. Clone the repository to your local machine.
-    git clone <repository_url>
-
-2. Navigate to the project directory.
-    cd graph-maze-solver
+    `git clone <repository_url>`
+   
+3. Navigate to the project directory.
+    `cd graph-maze-solver`
     
-3. Compile the program using your preferred C++ compiler, ensuring that the SFML library is linked correctly.
+4. Compile the program using your preferred C++ compiler, ensuring that the SFML library is linked correctly.
 
-    For Windows: g++ main.cpp -o my_sfml_app -I C:\SFML-3.0.2\include -L C:\SFML-3.0.2\lib -l sfml-graphics -l sfml-window -l sfml-system
-    For Linux: g++ main.cpp -o my_sfml_app -lsfml-graphics -lsfml-window -lsfml-system
-    For MacOS: g++ main.cpp -o my_sfml_app -lsfml-graphics -lsfml-window -lsfml-system
+    For Windows: `g++ main.cpp -o my_sfml_app -I C:\SFML-3.0.2\include -L C:\SFML-3.0.2\lib -l sfml-graphics -l sfml-window -l sfml-system`
+   
+    For Linux: `g++ main.cpp -o my_sfml_app -lsfml-graphics -lsfml-window -lsfml-system`
+   
+    For MacOS: `g++ main.cpp -o my_sfml_app -lsfml-graphics -lsfml-window -lsfml-system`
+   
 
-4. Run the compiled program.
-    ./my_sfml_app.exe
-5. The program will display a window with the maze and visualize the solving process.        
+5. Run the compiled program.
+
+    `./my_sfml_app.exe`
+6. The program will display a window with the maze and visualize the solving process.        
 
 ## Customization
 - You can modify the maze layout by changing the `maze` variable in the `main.cpp` file.
